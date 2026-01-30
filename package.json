@@ -1,0 +1,24 @@
+{
+  "name": "k6-performance-testing",
+  "version": "1.0.0",
+  "description": "Projet de tests de performance avec k6",
+  "main": "api/server.js",
+  "scripts": {
+    "start": "node api/server.js",
+    "dev": "node --watch api/server.js",
+    "test:smoke": "k6 run tests/scenarios/smoke-test.js",
+    "test:load": "k6 run tests/scenarios/load-test.js",
+    "test:stress": "k6 run tests/scenarios/stress-test.js",
+    "test:spike": "k6 run tests/scenarios/spike-test.js",
+    "test:soak": "k6 run tests/scenarios/soak-test.js",
+    "test:all": "npm run test:smoke && npm run test:load && npm run test:stress"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  },
+  "devDependencies": {},
+  "keywords": ["k6", "performance", "testing", "load-testing"],
+  "author": "",
+  "license": "MIT"
+}
